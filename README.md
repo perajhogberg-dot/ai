@@ -41,4 +41,5 @@ utredningar/ai-paverkan-pa-arbetskraften/   Vidarebefordran till /phu01/
 
 1. Kopiera `nyheter/handelskammaren-ai-exponering/` till en ny mapp och byt text, datum, länkar och metadata.
 2. Lägg ett kort överst i `nyheter/index.html` och byt kortet på startsidan.
-3. Lägg till adressen i `sitemap.xml` och `llms.txt`.
+3. Gör en engelsk översättning i `en/news/` (visas på perhogberg.com), med kort i `en/news/index.html` och på `en/index.html`.
+4. Lägg till adresserna i `sitemap.xml` och `llms.txt`.
