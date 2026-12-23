@@ -22,6 +22,7 @@
 
 ## Nyheter och andra rapporter
 
+- [AI och jobben: inget ras, men svårare att ta sig in](https://perhogberg.se/nyheter/ai-och-jobben/): genomgång av fem källor (2026-12-23)
 - [Exponerad för AI är inte samma sak som ersatt](https://perhogberg.se/nyheter/handelskammaren-ai-exponering/): kommentar till Stockholms Handelskammares rapport om AI-exponering (2026-12-23)
 
 ## Om
