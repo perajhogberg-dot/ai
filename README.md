@@ -13,6 +13,8 @@ phu01/rapport/              Hela rapporten som webbsida (svenska), byggs med pan
 phu01/report/               Hela rapporten som webbsida (engelska)
 phu01/*.md                  Textversioner för AI-verktyg
 llms.txt, sitemap.xml       Vägvisare för sökmotorer och AI-verktyg
+nyheter/index.html          Nyheter och andra rapporter (lista)
+nyheter/<namn>/index.html   En sida per kommentar: notis, kommentar, källor
 om/index.html               Om författaren, intressen och kontakt
 ai-program/index.html       AI-program (tom tills första publiceras)
 assets/style.css            Gemensam stilmall
@@ -34,3 +36,9 @@ utredningar/ai-paverkan-pa-arbetskraften/   Vidarebefordran till /phu01/
 1. Skapa `phu02/index.html` genom att kopiera `phu01/index.html`.
 2. Sätt `--accent` för sidan till rapportens färg och byt innehåll, filer och trovärdighetsblock.
 3. Lägg till ett kort i `utredningar/index.html` och uppdatera "Senaste utredningen" på startsidan.
+
+## Lägga till en nyhet
+
+1. Kopiera `nyheter/handelskammaren-ai-exponering/` till en ny mapp och byt text, datum, länkar och metadata.
+2. Lägg ett kort överst i `nyheter/index.html` och byt kortet på startsidan.
+3. Lägg till adressen i `sitemap.xml` och `llms.txt`.

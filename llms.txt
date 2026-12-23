@@ -20,6 +20,10 @@
 - [Äldreomsorg (Markdown)](https://perhogberg.se/ai-program/visionen/aldreomsorg/aldreomsorg.md)
 - [Skolan (Markdown)](https://perhogberg.se/ai-program/visionen/skolan/skolan.md)
 
+## Nyheter och andra rapporter
+
+- [Exponerad för AI är inte samma sak som ersatt](https://perhogberg.se/nyheter/handelskammaren-ai-exponering/): kommentar till Stockholms Handelskammares rapport om AI-exponering (2026-12-23)
+
 ## Om
 
 - [Om författaren](https://perhogberg.se/om/): bakgrund, uppdrag och redovisning av intressen

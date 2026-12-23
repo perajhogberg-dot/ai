@@ -193,3 +193,8 @@ p { margin: 0 0 1em; }
 .vis-card.base { grid-column: 1 / -1; border-top-color: var(--navy); background: var(--mist); }
 .vis-card p { font-size: 0.93rem; color: var(--ink-2); margin: 0.2rem 0 0.4rem; }
 @media (max-width: 820px) { .vis-grid { grid-template-columns: 1fr; } }
+
+/* ---------- nyheter ---------- */
+.report-card.news-card { grid-template-columns: 1fr; }
+.nav { flex-wrap: wrap; row-gap: 0; }
+@media (max-width: 520px) { .nav { gap: 0 0.8rem; font-size: 0.9rem; } }
